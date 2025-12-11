@@ -8,7 +8,6 @@ function App() {
   return (
     <div>
       <BrowserRouter>
-      
       <Nav></Nav>
       <Routes>
         <Route path='/' element={<Blog></Blog>}></Route>
